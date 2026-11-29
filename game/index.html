@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skyfall Isles — a sky-bound voxel sandbox</title>
+<meta name="description" content="Skyfall Isles: mine, build and survive two mirrored island bands while gravity turns over every forty seconds.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23081222'/%3E%3Cpath d='M16 4 28 16 16 28 4 16Z' fill='%235ff0dc'/%3E%3C/svg%3E">
+<style>
+  html, body {
+    margin: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #040812;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:
+      radial-gradient(circle at 50% 20%, #12283c 0%, #040812 62%, #02040a 100%);
+  }
+  #game {
+    display: block;
+    width: 100vw;
+    height: 100vh;
+    background: #071120;
+    box-shadow: 0 0 80px rgba(70, 200, 220, 0.14);
+    touch-action: none;
+    cursor: crosshair;
+  }
+  noscript {
+    color: #cfeef4;
+    font: 16px system-ui, sans-serif;
+    padding: 24px;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Skyfall Isles: a 2D voxel sandbox across two mirrored island bands. Gravity flips every forty seconds; collect six sky-gems and reach the Sky Anchor."></canvas>
+<noscript>Skyfall Isles needs JavaScript enabled.</noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

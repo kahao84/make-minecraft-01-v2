@@ -1,0 +1,6 @@
+[
+  { "name": "1-title.jpg", "query": "?shot=start&seed=1337" },
+  { "name": "2-flip-warning.jpg", "query": "?shot=play&seed=1337" },
+  { "name": "3-underside.jpg", "query": "?shot=under&seed=1337" },
+  { "name": "4-anchor.jpg", "query": "?shot=win&seed=1337" }
+]
